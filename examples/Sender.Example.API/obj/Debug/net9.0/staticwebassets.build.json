@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "bdPfOarasqFVuy4V79fB0H5xM80EAsOgJ0kqDhh0eXE=",
+  "Source": "Sender.Example.API",
+  "BasePath": "_content/Sender.Example.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

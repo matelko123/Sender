@@ -1,0 +1,15 @@
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\bin\Debug\net9.0\Sender.Core.deps.json
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\bin\Debug\net9.0\Sender.Core.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\bin\Debug\net9.0\Sender.Core.pdb
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\bin\Debug\net9.0\Sender.Messaging.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\bin\Debug\net9.0\Sender.Messaging.pdb
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.csproj.AssemblyReference.cache
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.AssemblyInfoInputs.cache
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.AssemblyInfo.cs
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.csproj.CoreCompileInputs.cache
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.C.B45B865A.Up2Date
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\refint\Sender.Core.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\Sender.Core.pdb
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Core\obj\Debug\net9.0\ref\Sender.Core.dll

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Sender.Example.API.props" />
+</Project>

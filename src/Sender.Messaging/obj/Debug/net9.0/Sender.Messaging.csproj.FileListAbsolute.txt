@@ -1,0 +1,11 @@
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.AssemblyInfoInputs.cache
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.AssemblyInfo.cs
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.csproj.CoreCompileInputs.cache
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\bin\Debug\net9.0\Sender.Messaging.deps.json
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\bin\Debug\net9.0\Sender.Messaging.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\bin\Debug\net9.0\Sender.Messaging.pdb
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\refint\Sender.Messaging.dll
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\Sender.Messaging.pdb
+C:\Users\mateu\RiderProjects\Sender\src\Sender.Messaging\obj\Debug\net9.0\ref\Sender.Messaging.dll
